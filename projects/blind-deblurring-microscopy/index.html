@@ -62,12 +62,14 @@
   <header class="page-header">
     <h1>Blind deblurring in fluorescence microscopy</h1>
     <p class="meta">PhD project · Ongoing</p>
-    <p class="lead">Jointly estimating the sharp image and the unknown blur from a single fluorescence microscopy image, with deep learning and diffusion priors.</p>
+    <p class="lead">Estimating the unknown, spatially varying blur from a single fluorescence microscopy image with deep learning, and using it to restore the sharp image.</p>
     <div class="links">
       
-      <a class="pill" href="https://github.com/mh-nguyen712/blind_deblur_diffusion">Code</a>
+      <a class="pill" href="https://arxiv.org/abs/2611.34607">Paper</a>
       
-      <a class="pill" href="https://arxiv.org/abs/2508.02923">Paper</a>
+      <a class="pill" href="https://github.com/pierre-weiss/deepblur-napari">Code</a>
+      
+      <a class="pill" href="https://deepblur.mambo-utoulouse.fr">Demo</a>
       
       <a class="pill" href="/assets/pdf/poster_iabm_2025.pdf">Poster</a>
       
@@ -79,7 +81,7 @@
   <div class="prose"><ul>
   <li>Covers diffraction-limited blurs (Zernike polynomials), spatially varying blurs, and 2D/3D settings.</li>
   <li>Efficient PyTorch implementation, with ongoing validation on RIM, TIRF and confocal microscopes.</li>
-  <li>Theory: a Morse-Bott analysis of MAP estimation with learned priors, explaining when gradient-based methods recover the right image and why the “blurry trap” persists.</li>
+  <li>DeepBlur: a neural network trained only on physical simulations that estimates spatially varying PSFs from a single image, validated on 1,290 images aberrated with a deformable mirror. Available in <a href="https://deepinv.github.io/deepinv/">DeepInverse</a>, as a <a href="https://napari-hub.org/plugins/deepblur-napari.html">napari plugin</a> and as a <a href="https://deepblur.mambo-utoulouse.fr">web demo</a>.</li>
   <li>Joint work with Pierre Weiss, Florian Sarron, Paul Escande, Thomas Mangeat and Sylvain Cantaloube. Presented at <a href="https://imabio-cnrs.fr/mifobio-2025/">MIFOBIO 2025</a>.</li>
 </ul>
 </div>
