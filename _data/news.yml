@@ -1,6 +1,13 @@
 # News items, newest first: add new entries at the top (they are shown in this order).
 # `text` is Markdown: links like [ICML 2026](https://icml.cc/) work.
 
+- date: 2026-11-25
+  text: >-
+    New preprint: ["Blind spatially varying PSF estimation for fluorescence microscopy"](https://arxiv.org/abs/2611.34607).
+    We introduce DeepBlur, a neural network trained only on physical simulations that estimates spatially varying PSFs from a single
+    fluorescence image, and validate it on 1,290 images aberrated with a deformable mirror. Try it in the
+    [web demo](https://deepblur.mambo-utoulouse.fr) or the [napari plugin](https://napari-hub.org/plugins/deepblur-napari.html).
+
 - date: 2026-11-17
   text: >-
     Gave a talk on "From analytic CNN surrogates to recovery guarantees for learned inverse-problem solvers" at the

@@ -121,6 +121,7 @@
   abbr          = {ICML},
   selected      = {true},
   year          = {2026},
+  month         = jul,
   eprint        = {2601.10334},
   archiveprefix = {arXiv},
   primaryclass  = {cs.CV},
@@ -128,4 +129,23 @@
   code          = {https://github.com/mh-nguyen712/analytical_mmse},
   bibtex_show   = {true},
   abstract      = {Supervised convolutional neural networks (CNNs) are widely used to solve imaging inverse problems, achieving state-of-the-art performance in numerous applications. However, despite their empirical success, these methods are poorly understood from a theoretical perspective and often treated as black boxes. To bridge this gap, we analyze trained neural networks through the lens of the Minimum Mean Square Error (MMSE) estimator, incorporating functional constraints that capture two fundamental inductive biases of CNNs: translation equivariance and locality via finite receptive fields. Under the empirical training distribution, we derive an analytic, interpretable, and tractable formula for this constrained variant, termed Local-Equivariant MMSE (LE-MMSE). Through extensive numerical experiments across various inverse problems (denoising, inpainting, deconvolution), datasets (FFHQ, CIFAR-10, FashionMNIST), and architectures (U-Net, ResNet, PatchMLP), we demonstrate that our theory matches the neural networks outputs (PSNR ≳ 25 dB). Furthermore, we provide insights into the differences between physics-aware and physics-agnostic estimators, the impact of high-density regions in the training (patch) distribution, and the influence of other factors (dataset size, patch size, etc).}
+}
+
+@misc{nguyen2026blindspatiallyvaryingpsf,
+  title         = {Blind spatially varying PSF estimation for fluorescence microscopy},
+  author        = {Nguyen, Minh Hai and Sarron, Florian and Escande, Paul and Cantaloube, Sylvain and Mangeat, Thomas and Weiss, Pierre},
+  year          = {2026},
+  month         = nov,
+  eprint        = {2611.34607},
+  archiveprefix = {arXiv},
+  primaryclass  = {physics.optics},
+  url           = {https://arxiv.org/abs/2611.34607},
+  pdf           = {https://arxiv.org/pdf/2611.34607},
+  abbr          = {arXiv},
+  selected      = {true},
+  preview       = {deepblur_psf_map.jpg},
+  code          = {https://github.com/pierre-weiss/deepblur-napari},
+  html          = {https://deepblur.mambo-utoulouse.fr},
+  bibtex_show   = {true},
+  abstract      = {Optical aberrations degrade fluorescence microscopy images and measuring the underlying point spread function (PSF) often requires dedicated acquisitions or isolated emitters. Here we introduce DeepBlur, a neural network that estimates spatially varying two-dimensional PSFs directly from single images of biological structures. Trained entirely on physical simulations spanning aberrations, illumination and noise, it adapts to diverse imaging conditions without requiring user-supplied optical parameters. Using a deformable mirror, we acquire 1,290 images and assess blind PSF estimates against independent references. DeepBlur estimates agree closely with these references and improve deconvolution of experimentally aberrated images. Local PSF estimation also enables correction of spatially varying defocus and improves random-illumination super-resolution reconstruction in biological tissue. Available through DeepInv, a napari plugin and a web demonstration, DeepBlur can be readily integrated into computational microscopy workflows.}
 }
